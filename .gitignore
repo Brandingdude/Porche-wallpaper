@@ -1,0 +1,8 @@
+# API key — never commit
+.config
+
+# Runtime state
+.downloaded.log
+.current_wallpaper
+.rotation.log
+.launchagent.log
